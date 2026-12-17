@@ -1,6 +1,6 @@
 <div align="center">
 
-# Jorge Aguilar · overdevop
+# Jorge · overdevop
 
 **Ingeniero de software | Arquitectura de software | Desarrollo de productos digitales**
 
